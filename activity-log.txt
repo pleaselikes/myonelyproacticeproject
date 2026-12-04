@@ -9,3 +9,4 @@
 2026-12-01 12:39:00 sync values slightly 13162
 2026-12-02 10:15:11 optimize layout a bit 10238
 2026-12-03 10:48:04 standardize descriptions a bit 30700
+2026-12-04 11:49:47 document summary for clarity 10225
