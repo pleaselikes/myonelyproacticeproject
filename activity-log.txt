@@ -45,3 +45,4 @@
 2026-12-23 01:04:00 rework headings 4505
 2026-12-23 19:30:17 review outline as planned 21659
 2026-12-24 01:52:11 restructure paths a bit 26647
+2026-12-24 06:07:37 streamline metadata as planned 3347
