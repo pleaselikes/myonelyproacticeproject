@@ -65,3 +65,4 @@
 2026-12-29 22:23:06 tidy records for consistency 7052
 2026-12-30 04:39:12 rework metadata a bit 4014
 2026-12-30 09:24:12 adjust overview for consistency 13939
+2026-12-30 17:42:29 adjust docs 1937
