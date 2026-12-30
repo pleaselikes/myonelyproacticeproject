@@ -66,3 +66,4 @@
 2026-12-30 04:39:12 rework metadata a bit 4014
 2026-12-30 09:24:12 adjust overview for consistency 13939
 2026-12-30 17:42:29 adjust docs 1937
+2026-12-31 01:20:16 validate outline 26006
